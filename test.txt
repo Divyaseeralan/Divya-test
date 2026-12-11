@@ -1,4 +1,0 @@
-name
-dob
-ph
-add
